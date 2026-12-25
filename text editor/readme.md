@@ -1,0 +1,1 @@
+This repo consist of js mini projects
